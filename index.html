@@ -3,17 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>студия ЛФК в Санкт-Петербурге</title>
-<meta name="description" content="Студия лечебной физкультуры на Большой Посадской, 16. Тренировки под контролем тренеров: спина и шея, осанка и сколиоз, мягкая нагрузка, здоровый фитнес.">
-<meta name="keywords" content="ЛФК СПб, лечебная физкультура Санкт-Петербург, студия ЛФК, массаж СПб, ЛФК Петроградская, коррекция осанки, реабилитация после травм, здоровый фитнес, ЛФК для детей, боли в спине лечение">
+<title>ЛФК и массаж в СПб на Петроградской | Центр ЛФК и массажа</title>
+<meta name="description" content="Студия ЛФК на Большой Посадской, 16. Тренировки под контролем тренеров: спина и шея, осанка и сколиоз, мягкая нагрузка, здоровый фитнес.">
+<meta name="keywords" content="ЛФК СПб, ЛФК Санкт-Петербург, студия ЛФК, массаж СПб, ЛФК Петроградская, коррекция осанки, реабилитация после травм, здоровый фитнес, ЛФК для детей, боли в спине ЛФК">
 <link rel="canonical" href="https://lfkkinezio.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Центр ЛФК и массажа в Санкт-Петербурге">
-<meta property="og:description" content="Студия лечебной физкультуры на Большой Посадской, 16. Тренировки под контролем тренеров: спина и шея, осанка и сколиоз, массаж, здоровый фитнес.">
+<meta property="og:description" content="Студия ЛФК на Большой Посадской, 16. Тренировки под контролем тренеров: спина и шея, осанка и сколиоз, массаж, здоровый фитнес.">
 <meta property="og:url" content="https://lfkkinezio.com/">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Центр ЛФК и массажа">
 <meta property="og:image" content="https://lfkkinezio.com/images/individual.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Центр ЛФК и массажа в Санкт-Петербурге">
+    <meta name="twitter:description" content="Студия ЛФК на Большой Посадской, 16. Тренировки под контролем тренеров: спина и шея, осанка и сколиоз, массаж, здоровый фитнес.">
+    <meta name="twitter:image" content="https://lfkkinezio.com/images/individual.jpeg">
 <link rel="icon" type="image/png" href="images/logo.png?v=2">
 <link rel="apple-touch-icon" href="images/logo.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,6 +84,7 @@ header.scrolled{
   font-family:var(--serif);
   font-size:24px;letter-spacing:.3em;font-weight:500;
 }
+.logo img{height:40px;width:auto;display:block}
 nav{display:flex;gap:34px}
 nav a{
   font-family:var(--mono);
@@ -94,6 +99,14 @@ nav a::after{
 }
 nav a:hover{color:var(--cream)}
 nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-dropdown{position:relative}
+.nav-toggle{font-family:var(--mono);font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px;position:relative;transition:color .3s;padding:0}
+.nav-toggle:hover,.nav-dropdown.open .nav-toggle{color:var(--cream)}
+.nav-list{position:absolute;top:calc(100% + 22px);left:0;min-width:300px;background:var(--bg);border:1px solid var(--line);padding:10px 0;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s;z-index:100;box-shadow:0 12px 32px rgba(27,58,82,.12)}
+.nav-dropdown.open .nav-list{opacity:1;visibility:visible;transform:translateY(0)}
+.nav-list a{display:block;padding:12px 22px;color:var(--dim);font-family:var(--sans);font-size:15px;letter-spacing:.02em;text-transform:none;transition:color .25s,background .25s,padding-left .35s}
+.nav-list a::after{display:none}
+.nav-list a:hover{color:var(--sage);padding-left:30px;background:var(--bg2)}
 .hdr-btn{
   font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;
   background:var(--cream);color:var(--bg);
@@ -181,7 +194,7 @@ nav a:hover::after{transform:scaleX(1);transform-origin:left}
 .hero{
   min-height:100vh;
   display:flex;flex-direction:column;justify-content:flex-end;
-  padding:100px 44px 0;
+  padding:227px 44px 0;
   position:relative;
 }
 .hero-kicker{
@@ -204,7 +217,7 @@ body.loaded .mask>span{transform:none}
 }
 .hl2 span,.hl3 span{
   font-family:var(--sans);font-weight:700;
-  font-size:clamp(58px,11.5vw,168px);
+  font-size:clamp(58px,10vw,140px);
   line-height:.94;letter-spacing:-.025em;text-transform:uppercase;
 }
 .hl3 span{
@@ -243,7 +256,7 @@ body.loaded .mask>span{transform:none}
 }
 .hero-meta .coords{color:var(--sage)}
 @media(max-width:760px){
-  .hero{padding:80px 20px 0}
+  .hero{padding:212px 20px 0}
   .hero-bottom{flex-direction:column;align-items:flex-start}
   .hero-meta{text-align:left}
 }
@@ -277,6 +290,7 @@ section{padding:140px 44px}
   display:flex;align-items:center;gap:18px;
 }
 .sec-label::after{content:'';flex:1;height:1px;background:var(--line)}
+h2.sec-label{margin:0;font:inherit;font-weight:inherit}
 
 /* ---------- about ---------- */
 .about-grid{
@@ -284,13 +298,39 @@ section{padding:140px 44px}
 }
 .about-big{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(26px,3.6vw,50px);line-height:1.28;letter-spacing:-.005em;
+  font-size:clamp(26px,3.4vw,44px);line-height:1.28;letter-spacing:-.005em;
   max-width:32ch;
 }
 .about-side{
   display:flex;flex-direction:column;gap:48px;padding-top:12px;
 }
-.about-side p{font-size:17px;font-weight:300;color:var(--dim);max-width:30ch}
+.about-side p{font-size:16px;font-weight:300;color:var(--dim);max-width:30ch}
+.about-seo{
+  margin-top:8vh;
+  display:flex;flex-direction:column;gap:22px;
+}
+.about-seo p{
+  font-size:18px;font-weight:300;line-height:1.7;color:var(--dim);
+}
+.about-seo p strong{font-weight:500;color:var(--cream)}
+.about-link{
+  color:var(--sage);font-weight:500;
+  background-image:linear-gradient(var(--sage),var(--sage));
+  background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:color .3s,background-size .35s cubic-bezier(.16,1,.3,1);
+}
+.about-link:hover{color:var(--cream);background-size:0 1px}
+.about-more{
+  display:inline-flex;align-items:center;gap:10px;align-self:flex-start;
+  margin-top:6px;
+  font-family:var(--mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  color:var(--cream);
+  border:1px solid var(--cream);
+  padding:12px 22px;
+  transition:background .35s,color .35s,border-color .35s,transform .35s;
+}
+.about-more:hover{background:var(--sage);color:#EAF2F8;border-color:var(--sage);transform:translateY(-2px)}
+@media(max-width:960px){.about-seo{margin-top:6vh}}
 .gallery{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -307,12 +347,16 @@ section{padding:140px 44px}
 }
 .g-item:hover img{transform:scale(1.015)}
 .g-cap{
-  display:block;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
   font-family:var(--mono);font-size: 15px;letter-spacing:.16em;text-transform:uppercase;
   color:#EAF2F7;
   background:rgba(27,58,82,.72);
-  padding:9px 16px;
+  padding:14px 18px;
+  transition:background .35s,padding .35s;
 }
+.g-cap i{font-style:normal;font-family:var(--mono);transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.g-item:hover .g-cap{background:var(--sage);padding-right:22px}
+.g-item:hover .g-cap i{transform:translateX(6px)}
 .g-num{
   position:absolute;top:16px;right:16px;
   font-family:var(--mono);font-size: 15px;letter-spacing:.14em;
@@ -332,7 +376,7 @@ section{padding:140px 44px}
 .stat+.stat{padding-left:28px}
 .stat-n{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(34px,4.4vw,58px);line-height:1;
+  font-size:clamp(34px,4vw,50px);line-height:1;
 }
 .stat-n em{font-size:.7em;margin-left:2px}
 .stat-l{
@@ -379,7 +423,7 @@ section{padding:140px 44px}
 .dir-row:hover .dir-num{color:#7FB8D6}
 .dir-row h3{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(28px,3.6vw,50px);line-height:1.1;color:var(--ink);
+  font-size:clamp(28px,3.4vw,44px);line-height:1.1;color:var(--ink);
   transition:color .45s;
   max-width:12ch;
 }
@@ -435,12 +479,14 @@ section{padding:140px 44px}
 .online-photo img,.online-photo video{width:100%;display:block;filter:grayscale(1) sepia(.25) brightness(1) contrast(1.05);aspect-ratio:4/3;object-fit:cover}
 .online-title{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(28px,3.6vw,50px);line-height:1.2;margin-bottom:clamp(32px,4vw,56px);
+  font-size:clamp(28px,3.4vw,44px);line-height:1.2;margin-bottom:clamp(32px,4vw,56px);
 }
 .online-desc{
   font-size:17px;font-weight:300;color:var(--dim);line-height:1.6;
   margin-bottom:28px;max-width:36ch;
 }
+.online-cta-btn{display:inline-block;font-size:18px;font-weight:600;color:var(--bg);background:var(--cream);padding:14px 32px;border-radius:12px;text-decoration:none;margin:24px 0 20px;transition:opacity .3s}
+.online-cta-btn:hover{opacity:.85}
 .online-card .dir-tag{text-align:left;line-height:2}
 @media(max-width:860px){
   .online-card{grid-template-columns:1fr;gap:32px}
@@ -448,7 +494,12 @@ section{padding:140px 44px}
 
 /* ---------- doctors ---------- */
 .docs-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px}
-.doc{padding-top:0;min-width:0}
+.doc{display:block;padding-top:0;min-width:0;color:inherit;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.doc:hover{transform:translateY(-4px)}
+.doc:hover .doc-name{color:var(--sage)}
+.doc-name{transition:color .35s}
+.doc-photo img{transition:filter .6s,transform .6s cubic-bezier(.16,1,.3,1)}
+.doc:hover .doc-photo img{transform:scale(1.03)}
 .doc-photo{
   aspect-ratio:3/3.6;width:100%;
   background:linear-gradient(155deg,#DDE9F2 0%,#CFE0EC 100%);
@@ -476,14 +527,27 @@ section{padding:140px 44px}
 }
 .doc-name{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(30px,3.4vw,46px);line-height:1.05;
+  font-size:clamp(30px,3.2vw,42px);line-height:1.05;
   margin-top:28px;
 }
 .doc-role{
   font-family:var(--mono);font-size: 15px;letter-spacing:.16em;text-transform:uppercase;
   color:var(--sage);margin:16px 0 20px;
 }
-.doc-bio{font-size:17px;font-weight:300;color:var(--dim);max-width:40ch}
+.doc-bio{font-size:16px;font-weight:300;color:var(--dim);max-width:40ch}
+.doc-more{
+  display:inline-flex;align-items:center;gap:10px;
+  margin-top:28px;
+  font-family:var(--mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  color:var(--cream);
+  border:1px solid var(--cream);
+  padding:12px 22px;
+  background:transparent;
+  transition:background .35s,color .35s,border-color .35s,transform .35s,gap .35s;
+}
+.doc-more i{font-style:normal;font-family:var(--mono);transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.doc:hover .doc-more{background:var(--sage);color:#EAF2F8;border-color:var(--sage);transform:translateY(-2px)}
+.doc:hover .doc-more i{transform:translateX(4px)}
 @media(max-width:860px){.docs-grid{grid-template-columns:1fr;gap:56px}}
 
 /* ---------- reviews ---------- */
@@ -519,7 +583,7 @@ a.price-row:hover{background:rgba(27,58,82,.04)}
 a.price-row:hover .price-arrow{transform:translateX(4px);opacity:1}
 .price-name{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(22px,2.8vw,36px);line-height:1.2;
+  font-size:clamp(22px,2.6vw,32px);line-height:1.2;
 }
 .price-dur{
   font-family:var(--mono);font-size:15px;letter-spacing:.14em;
@@ -539,38 +603,18 @@ a.price-row:hover .price-arrow{transform:translateX(4px);opacity:1}
 }
 
 /* ---------- contacts ---------- */
-.contacts-grid{
-  display:grid;grid-template-columns:1fr auto;gap:64px;align-items:end;
-}
-.addr .a1{
-  display:block;font-family:var(--serif);font-style:italic;font-weight:400;
-  font-size:clamp(30px,4vw,56px);color:var(--sage);
-}
-.addr .a2{
-  display:block;font-family:var(--serif);font-weight:400;
-  font-size:clamp(40px,6.4vw,92px);line-height:1.02;letter-spacing:-.01em;
-}
-.addr .a3{
-  display:block;font-family:var(--sans);font-weight:700;
-  font-size:clamp(40px,6.4vw,92px);line-height:1.05;text-transform:uppercase;
-  color:transparent;-webkit-text-stroke:1.5px rgba(27,58,82,.85);
-  margin:6px 0 36px;
-}
-.addr .a3 em{
-  font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;
-  font-size:.5em;-webkit-text-stroke:0;letter-spacing:0;
-}
-.c-links{display:flex;flex-direction:column;gap:14px}
-.c-link{
-  font-family:var(--serif);font-size:clamp(20px,2.2vw,28px);
-  padding:22px 24px;
-  border:1px solid var(--cream);
-  background:var(--cream);color:var(--bg);
-  display:flex;align-items:center;gap:12px;
-  transition:background .4s,color .4s,border-color .4s,transform .4s;
-}
-.c-link .cl-icon{width:30px;height:30px;flex-shrink:0}
-.c-link .cl-sub{font-family:var(--mono);font-size:14px;color:#4A90B8;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;margin-left:auto}
+#contacts{padding:48px 44px 32px;background:var(--cream);border-top:1px solid rgba(234,242,248,.14);border-bottom:1px solid rgba(234,242,248,.14)}
+#contacts .sec-label{margin-bottom:28px}
+.contacts-main{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:stretch}
+.c-info{display:flex;flex-direction:column;gap:24px}
+.c-addr{font-family:var(--sans);font-weight:600;font-size:20px;color:#EAF2F8;line-height:1.4}
+.c-addr-sub{font-family:var(--mono);font-size:14px;letter-spacing:.06em;color:rgba(234,242,248,.55);margin-top:4px}
+.c-hours{font-family:var(--mono);font-size:15px;letter-spacing:.08em;color:rgba(234,242,248,.75);line-height:2}
+.c-hours b{color:#EAF2F8;font-weight:500}
+.c-links{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c-link{font-family:var(--sans);font-size:16px;font-weight:500;padding:14px 18px;border:1px solid #EAF2F8;background:#EAF2F8;color:var(--cream);display:flex;align-items:center;gap:10px;transition:background .4s,color .4s,border-color .4s,transform .4s}
+.c-link .cl-icon{width:24px;height:24px;flex-shrink:0}
+.c-link .cl-sub{font-family:var(--mono);font-size:12px;color:var(--sage);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;margin-left:auto}
 .c-link:hover{background:var(--sage);color:#EAF2F8;border-color:var(--sage);transform:translateY(-2px)}
 
 /* ---------- messenger icons in header ---------- */
@@ -586,59 +630,27 @@ a.price-row:hover .price-arrow{transform:translateX(4px);opacity:1}
   }
   header.hide{transform:translateY(calc(-100% - 80px))}
 }
-.c-note{
-  font-family:var(--mono);font-size: 15px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--dim2);margin:28px 0 40px;
-}
-.c-hours{font-family:var(--mono);font-size:15px;letter-spacing:.08em;color:var(--dim);line-height:2.3}
-.c-hours b{color:var(--cream);font-weight:500}
-.contacts-bottom{
-  display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:stretch;
-  margin-top:64px;
-}
-.contacts-bottom .cb-links{display:flex;flex-direction:column;height:100%}
-.contacts-bottom .cb-links .c-links{flex:1;display:flex;flex-direction:column;gap:14px}
-.contacts-bottom .cb-links .c-link{flex:1}
-.contacts-bottom .cb-links .c-note{flex-shrink:0}
-.contacts-bottom .map-wrap{margin-top:0;height:100%;display:flex;flex-direction:column}
-.contacts-bottom .map-frame{flex:1;height:auto;min-height:280px}
-@media(max-width:860px){
-  .contacts-grid{grid-template-columns:1fr;gap:56px;max-width:540px;margin:0 auto}
-  .contacts-bottom{grid-template-columns:1fr;max-width:540px;margin:64px auto 0}
-}
-.map-wrap{
-  position:relative;overflow:hidden;
-}
-.map-frame{
-  display:block;width:100%;height:340px;border:0;
-  filter:grayscale(.35) sepia(.12);
-}
-.map-tag{
-  position:absolute;top:18px;left:18px;z-index:5;
-  font-family:var(--mono);font-size: 15px;letter-spacing:.16em;text-transform:uppercase;
-  color:#EAF2F8;
-  background:rgba(27,58,82,.85);
-  padding:10px 18px;
-  pointer-events:none;
-}
-.map-link{
-  position:absolute;bottom:18px;right:18px;z-index:5;
-  font-family:var(--mono);font-size: 15px;letter-spacing:.14em;text-transform:uppercase;
-  background:var(--cream);color:var(--bg);
-  padding:12px 20px;
-  transition:background .35s,transform .35s;
-  display:inline-flex;align-items:center;gap:10px;
-}
+.c-note{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(234,242,248,.45);margin-top:10px}
+.map-wrap{position:relative;overflow:hidden}
+.map-frame{display:block;width:100%;height:100%;min-height:220px;border:0;filter:grayscale(.35) sepia(.12)}
+.map-tag{position:absolute;top:14px;left:14px;z-index:5;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#EAF2F8;background:rgba(27,58,82,.85);padding:8px 14px;pointer-events:none}
+.map-link{position:absolute;bottom:14px;right:14px;z-index:5;font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:#EAF2F8;color:var(--cream);padding:10px 16px;transition:background .35s,transform .35s;display:inline-flex;align-items:center;gap:8px}
 .map-link:hover{background:var(--sage);color:#EAF2F8;transform:translateY(-2px)}
+@media(max-width:860px){
+  .contacts-main{grid-template-columns:1fr;max-width:540px;margin:0 auto;gap:32px}
+  .c-links{grid-template-columns:1fr}
+  .map-frame{height:200px}
+}
+@media(max-width:760px){#contacts{padding:32px 20px 16px}}
 
 /* ---------- footer ---------- */
-footer{overflow:hidden;border-top:1px solid var(--line)}
+footer{overflow:hidden;background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 .f-word{
   font-family:var(--sans);font-weight:700;
   font-size:clamp(120px,27vw,400px);
   line-height:.72;letter-spacing:.02em;
   text-align:center;
-  color:transparent;-webkit-text-stroke:1.5px rgba(27,58,82,.28);
+  color:transparent;-webkit-text-stroke:1.5px rgba(234,242,248,.28);
   margin-bottom:-.09em;
   user-select:none;
   transition:-webkit-text-stroke-color .6s;
@@ -646,18 +658,18 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 .f-word:hover{-webkit-text-stroke-color:rgba(74,144,184,.5)}
 .f-meta{
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  padding:26px 44px;border-top:1px solid var(--line);
+  padding:26px 44px;border-top:1px solid rgba(234,242,248,.14);
   font-family:var(--mono);font-size:14px;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--dim2);
+  color:rgba(234,242,248,.45);
 }
 .f-policies{
   display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;
-  padding:22px 44px;border-bottom:1px solid var(--line);
+  padding:22px 44px;border-bottom:1px solid rgba(234,242,248,.14);
 }
 @media(max-width:680px){.f-policies{grid-template-columns:1fr}}
 .f-policies a{
   font-family:var(--mono);font-size:12px;letter-spacing:.08em;
-  color:var(--dim2);text-decoration:underline;transition:color .3s;
+  color:rgba(234,242,248,.45);text-decoration:underline;transition:color .3s;
 }
 .f-policies a:hover{color:var(--sage)}
 @media(max-width:680px){.f-meta{padding:22px 20px}.f-policies{padding:18px 20px}}
@@ -701,19 +713,101 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 @media(max-width:860px){
   .vcourses-grid{grid-template-columns:1fr;gap:48px}
 }
+.logo{display:flex;flex-direction:column;gap:5px}.logo-addr{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);line-height:1.3;transition:color .3s}.logo-addr:hover{color:var(--sage)}@media(max-width:860px){.logo-addr{display:none}}
+/* double header override */
+header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;flex-direction:column;align-items:stretch;padding:0!important;background:transparent!important;border-bottom:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+header.scrolled{background:transparent!important;padding:0!important;border-bottom:none!important}
+header.hide{transform:translateY(-110%)}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:10px 44px;background:rgba(234,242,248,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.header-nav{display:flex;align-items:center;justify-content:center;gap:24px;padding:8px 44px;background:rgba(27,58,82,.96);color:#EAF2F8}
+.header-nav nav a,.header-nav .nav-toggle{color:#EAF2F8}
+.header-nav nav a:hover{color:#EAF2F8}
+.header-nav .nav-arrow{color:#EAF2F8}
+.header-nav .hdr-btn{color:#EAF2F8}
+.header-contacts{display:flex;align-items:center;gap:22px}
+.header-contacts a{font-family:var(--mono);font-size:12px;letter-spacing:.1em;display:inline-flex;align-items:center;gap:7px;color:var(--cream);font-weight:600;transition:color .3s;white-space:nowrap}
+.header-contacts a:hover{color:var(--sage)}
+.hc-phone{font-weight:500;color:var(--cream)}
+.logo{display:flex;align-items:center;gap:5px}
+.logo img{height:40px;width:auto;display:block}
+.logo-addr{display:none}
+@media(max-width:1020px){.header-nav nav{display:none}.header-nav .burger{display:flex;margin-left:auto}.header-nav .hdr-btn{display:none}.header-nav .hdr-right{margin-left:auto}}
+@media(max-width:860px){.header-contacts{display:none}}
+@media(max-width:680px){.header-top{padding:10px 20px}.header-nav{padding:8px 20px}.hdr-right{margin-right:0}.msg-icons{gap:8px}.msg-icons a{width:32px;height:32px}.msg-icons a img{width:17px;height:17px}}
+.mob-header-contacts{display:none;align-items:center;gap:8px;flex-shrink:0;margin-left:auto;margin-right:12px}
+.mob-header-contacts a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--dim2);transition:border-color .35s,transform .35s,opacity .35s;opacity:.75}
+.mob-header-contacts a:hover{border-color:var(--sage);opacity:1;transform:translateY(-2px)}
+.mob-header-contacts a img{width:18px;height:18px}
+.mob-header-contacts .mhc-phone{background:var(--cream);border-color:var(--cream);color:#EAF2F8;opacity:1}
+.mob-header-contacts .mhc-phone:hover{background:var(--sage);border-color:var(--sage);color:#EAF2F8}
+.mob-header-contacts .mhc-phone svg{width:16px;height:16px}
+@media(max-width:1020px){.mob-header-contacts{display:flex}}
+@media(min-width:861px) and (max-width:1020px){.mob-header-contacts .mhc-phone{display:none}}
+@media(max-width:480px){.mob-header-contacts a{width:32px;height:32px}.mob-header-contacts a img{width:15px;height:15px}.mob-header-contacts .mhc-phone svg{width:14px;height:14px}}
+.hdr-right{width:100%;box-sizing:border-box;padding:8px 44px;background:rgba(234,242,248,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);justify-content:flex-end;gap:18px}
+.hdr-right .msg-icons{position:static;top:auto;left:auto;transform:none;margin-top:0}
+.mob-menu-contacts{position:absolute;bottom:7vh;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.mob-menu-contacts a{font-family:var(--mono);font-size:14px;letter-spacing:.1em;text-transform:none;color:var(--cream);font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:7px;text-align:center;max-width:88vw;white-space:normal;transition:color .3s}
+.mob-menu-contacts a:last-child{font-size:12px;letter-spacing:.05em}
+.mob-menu-contacts a:hover{color:var(--sage)}
+@media(max-width:1020px){.header-nav{display:none}.hdr-right{display:none}.hero{padding-top:130px}.page{padding-top:130px}}
+/* mob-menu fix */
+.mob-menu{justify-content:flex-start!important;padding-top:100px;gap:32px;overflow-y:auto;background:rgba(234,242,248,.98)!important}
+/* mob-menu social */
+.mob-menu-footer{position:absolute;bottom:7vh;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+.mob-menu-social{display:flex;align-items:center;gap:14px}
+.mob-menu-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--dim2);opacity:.75;transition:border-color .35s,opacity .35s,transform .35s}
+.mob-menu-social a:hover{border-color:var(--sage);opacity:1;transform:translateY(-2px)}
+.mob-menu-social a img{width:20px;height:20px}
+.mob-menu-contacts{position:static;bottom:auto;left:auto;right:auto}
+
+/* ---------- promo bar ---------- */
+.promo-bar{
+  display:flex;align-items:center;justify-content:center;gap:0;
+  background:rgba(27,58,82,.96);color:#FFB347;
+  padding:12px 44px;text-decoration:none;
+  font-family:var(--sans);font-size:16px;font-weight:700;letter-spacing:.01em;text-transform:uppercase;
+  transition:background .3s;
+}
+.promo-bar:hover{background:#1B3A52}
+.promo-bar .pb-discount{
+  font-weight:800;font-size:21px;letter-spacing:.01em;
+  color:#FFB347;margin-right:.3em;
+}
+.promo-bar .pb-sep{color:rgba(255,179,71,.6);font-weight:700}
+.promo-bar .pb-title{font-weight:700;color:#FFB347;margin-right:.3em}
+.promo-bar .pb-date{
+  font-family:var(--sans);font-size:16px;letter-spacing:.01em;
+  color:#FFB347;font-weight:700;
+}
+.promo-bar .pb-arrow{color:#FFB347;font-weight:700;margin-left:4px}
+.promo-bar .pb-num{color:#FFB347;font-weight:700}
+.promo-bar .pb-on{color:#FFB347}
+@media(max-width:680px){
+  .promo-bar{padding:10px 20px;gap:9px;font-size:14px;flex-wrap:nowrap;justify-content:center;text-align:center}
+  .promo-bar .pb-discount{font-size:18px}
+  .promo-bar .pb-date{font-size:14px}
+  .promo-bar .pb-hide-sm{display:none}
+}
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "HealthClub",
+  "@id": "https://lfkkinezio.com/#organization",
   "name": "Центр ЛФК и массажа",
   "description": "Студия ЛФК в Санкт-Петербурге. Индивидуальные занятия ЛФК, массаж, реабилитация после травм, коррекция осанки.",
   "url": "https://lfkkinezio.com/",
   "image": "https://lfkkinezio.com/images/individual.jpeg",
+  "telephone": "+79992120902",
+  "priceRange": "2500–4000 ₽",
+  "sameAs": ["https://t.me/centr_lfk_massage"],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Большая Посадская, 16",
     "addressLocality": "Санкт-Петербург",
+    "addressRegion": "Санкт-Петербург",
+    "postalCode": "197198",
     "addressCountry": "RU"
   },
   "geo": {
@@ -721,37 +815,170 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     "latitude": 59.9622,
     "longitude": 30.3145
   },
-  "serviceType": ["ЛФК", "Массаж", "Реабилитация", "Здоровый фитнес"],
-  "areaServed": "Санкт-Петербург"
+  "areaServed": [
+    {"@type":"AdministrativeArea","name":"Санкт-Петербург"},
+    {"@type":"AdministrativeArea","name":"Петроградский район"},
+    {"@type":"AdministrativeArea","name":"Васильевский остров"},
+    {"@type":"AdministrativeArea","name":"Центральный район"},
+    {"@type":"AdministrativeArea","name":"Адмиралтейский район"},
+    {"@type":"AdministrativeArea","name":"Выборгский район"},
+    {"@type":"AdministrativeArea","name":"Калининский район"},
+    {"@type":"AdministrativeArea","name":"Приморский район"}
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "20:00"
+    }
+  ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Где записаться на ЛФК в СПб?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Студия «Центр ЛФК и массажа» находится на Большой Посадской, 16, в Петроградском районе, в 10 минутах пешком от метро «Горьковская». Запись на первичную консультацию — по телефону +7 999 212-09-02, в Telegram, WhatsApp или через кнопку «записаться» на сайте."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько стоит занятие ЛФК в Санкт-Петербурге?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Первичная консультация — от 2500 ₽, индивидуальное занятие ЛФК — от 3000 ₽, парное занятие — от 4000 ₽. Действуют абонементы со скидкой на курс от 5 занятий. Точную стоимость уточняйте у администратора."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "С какими проблемами помогает ЛФК?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ЛФК помогает при болях в спине и шее, грыжах диска, сколиозе и нарушениях осанки, после травм и операций (переломы, пластика ПКС, надрывы связок), при артрите и артрозе, а также в рамках здорового фитнеса для поддержания подвижности."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Занятия ЛФК индивидуальные или в группе?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Занятия проходят только индивидуально или вдвоём с инструктором — без больших групп. Программа подбирается под ваш запрос, цели и состояние после функциональной диагностики на первичном приёме."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли заниматься ЛФК на Петроградской после травмы?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Реабилитация после травм и операций — одно из основных направлений студии. Мы работаем с восстановлением после переломов, пластики ПКС, надрывов связок и сухожилий, травм стопы. Программа строится постепенно, с контролем техники и самочувствия."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Со скольких лет можно заниматься ЛФК детям в Санкт-Петербурге?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Мы работаем с детьми по направлениям: коррекция осанки, сколиоз, кифоз, плоскостопие, вальгусная стопа. Программа подбирается индивидуально после осмотра на первичной консультации."
+      }
+    }
+  ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115142526', 'ym');
+
+    ym(115142526, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><div><img src="https://mc.yandex.ru/watch/115142526" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
 <div class="grain"></div>
 <div class="gridlines"></div>
 
 <header id="header">
-  <nav>
+  <div class="header-top">
+    <div class="logo"><a href="/"><img src="images/logo.png" alt="ЛФК в СПб — Центр ЛФК и массажа"></a></div>
+    <div class="header-contacts">
+      <a class="hc-phone" href="tel:+79992120902"><svg class="hc-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+7 999 212-09-02</a>
+      <a class="hc-addr" href="https://yandex.ru/maps/org/tsentr_lfk_i_massazha/62061529451/?ll=30.325669%2C59.959697&z=16.5" target="_blank" rel="noopener"><svg class="hc-icon" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>СПб, Б. Посадская, 16 · м. Горьковская</a>
+    </div>
+      <div class="mob-header-contacts">
+        <a class="mhc-phone" href="tel:+79992120902" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        <a href="https://t.me/centr_lfk_massage?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><img src="telegram.svg?v=2" alt="Telegram"></a>
+        <a href="https://wa.me/79992120902?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><img src="whatsapp-icon.svg?v=2" alt="WhatsApp"></a>
+        <a href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener" title="MAX" aria-label="MAX"><img src="max.svg" alt="MAX"></a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+  
+  </div>
+  <div class="header-nav">
+    <nav>
     <a href="#about">студия</a>
-    <a href="#directions">с чем работаем</a>
+    <div class="nav-dropdown">
+      <button class="nav-toggle" type="button">с чем работаем <span class="nav-arrow">▾</span></button>
+      <div class="nav-list">
+        <a href="boli-v-spine-i-shee.html">Боли в спине и шее</a>
+        <a href="reabilitaciya-posle-travm.html">Реабилитация после травм</a>
+        <a href="kabinet-massazha.html">Массаж</a>
+        <a href="rabota-s-detmi.html">Работа с детьми</a>
+        <a href="artrit-i-artrozy.html">Артрит и артрозы</a>
+        <a href="zdorovyj-fitnes.html">Здоровый фитнес</a>
+      </div>
+    </div>
     <a href="#online">онлайн-программа</a>
     <a href="#docs">специалисты</a>
     <a href="#reviews">отзывы</a>
-    <a href="#prices">цены</a>
+    <div class="nav-dropdown">
+      <button class="nav-toggle" type="button">цены <span class="nav-arrow">▾</span></button>
+      <div class="nav-list">
+        <a href="pervichnaya-konsultaciya.html">Первичная консультация</a>
+        <a href="individualnye-zanyatiya.html">Индивидуальное занятие</a>
+        <a href="zanyatie-dlya-dvoih.html">Занятие для двоих</a>
+        <a href="abonement-lfk.html">Абонемент</a>
+        <a href="massazh-obshchij.html">Массаж общий</a>
+        <a href="massazh-po-zonam.html">Массаж по зонам</a>
+        <a href="videoprogramma-dlya-doma.html">Видеопрограмма для дома</a>
+      </div>
+    </div>
     <a href="#contacts">контакты</a>
   </nav>
+      </div>
+  <a class="promo-bar" href="#contacts">
+    <span class="pb-discount">−50%</span>
+    <span class="pb-title"><span class="pb-on">на</span> первичную консультацию</span>
+    <span class="pb-date"><span class="pb-on">до</span> <span class="pb-num">25</span> <span class="pb-on">ноября</span><span class="pb-arrow"> →</span></span>
+  </a>
   <div class="hdr-right">
     <a href="https://yandex.ru/maps/org/tsentr_lfk_i_massazha/62061529451/?booking%5Bpage%5D=menu&booking%5Bpermalink%5D=62061529451&l=carparks&ll=30.325669%2C59.959697&z=16.5" target="_blank" rel="noopener" class="hdr-btn">записаться →</a>
     <span class="msg-icons">
       <a href="https://t.me/centr_lfk_massage?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="Telegram"><img src="telegram.svg?v=2" alt="Telegram"></a>
       <a href="https://wa.me/79992120902?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="WhatsApp"><img src="whatsapp-icon.svg?v=2" alt="WhatsApp"></a>
-      <a href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener" title="MAX"><img src="MAX(1).svg" alt="MAX"></a>
+      <a href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener" title="MAX"><img src="max.svg" alt="MAX"></a>
     </span>
   </div>
-  <button class="burger" id="burger" aria-label="Меню">
-    <span></span><span></span><span></span>
-  </button>
 </header>
 
 <div class="mob-menu" id="mobMenu">
@@ -775,26 +1002,51 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </div>
   </div>
   <a href="#online">онлайн-программа</a>
-  <a href="#docs">специалисты</a>
+  <div class="mob-dropdown">
+    <div class="mob-dropdown-toggle">
+      <a href="#docs" class="mob-dropdown-link">специалисты</a>
+      <button class="mob-dropdown-arrow" aria-label="Раскрыть специалистов">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="mob-dropdown-list">
+      <div class="mob-dropdown-inner">
+        <a href="specialist-ivan.html">Иван</a>
+        <a href="specialist-roman.html">Роман</a>
+      </div>
+    </div>
+  </div>
   <a href="#reviews">отзывы</a>
   <a href="#prices">цены</a>
   <a href="#contacts">контакты</a>
+  <div class="mob-menu-footer">
+    <div class="mob-menu-social">
+      <a href="https://t.me/centr_lfk_massage?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="Telegram"><img src="telegram.svg?v=2" alt="Telegram"></a>
+      <a href="https://wa.me/79992120902?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" title="WhatsApp"><img src="whatsapp-icon.svg?v=2" alt="WhatsApp"></a>
+      <a href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener" title="MAX"><img src="max.svg" alt="MAX"></a>
+      <a href="https://mst.link/centr_lfk_i_massazha" target="_blank" rel="noopener" title="Онлайн-запись"><img src="zapis.svg" alt="Онлайн-запись"></a>
+    </div>
+    <div class="mob-menu-contacts">
+    <a href="tel:+79992120902"><svg class="hc-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+7 999 212-09-02</a>
+    <a href="https://yandex.ru/maps/org/tsentr_lfk_i_massazha/62061529451/?ll=30.325669%2C59.959697&z=16.5" target="_blank" rel="noopener"><svg class="hc-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>СПб, Б. Посадская, 16 · м. Горьковская</a>
+  </div>
+  </div>
 </div>
 
 <main>
 
 <section class="hero">
   <h1>
-    <span class="hl1"><span class="mask"><span>Центр ЛФК и массажа —</span></span></span>
-    <span class="hl2"><span class="mask"><span>Свободное</span></span></span>
-    <span class="hl3"><span class="mask"><span>тело <em>в движении</em></span></span></span>
+    <span class="hl1"><span class="mask"><span>Центр ЛФК и массажа в Санкт-Петербурге</span></span></span>
+    <span class="hl2"><span class="mask"><span>Свобода</span></span></span>
+    <span class="hl3"><span class="mask"><span>в <em>движении</em></span></span></span>
   </h1>
   <a href="https://yandex.ru/maps/org/tsentr_lfk_i_massazha/62061529451/?booking%5Bpage%5D=menu&booking%5Bpermalink%5D=62061529451&l=carparks&ll=30.325669%2C59.959697&z=16.5" target="_blank" rel="noopener" class="hero-cta btn-solid">записаться →</a>
   <div class="hero-bottom">
     <div class="hero-right">
       <p>Тренировки и массаж проводят дипломированные специалисты. Без шаблонов и боли — от диагностики до результата.</p>
     </div>
-    <div class="hero-meta">
+    <div class="hero-meta" data-nosnippet>
       Большая Посадская, 16<br>
       СПб · Петроградская сторона<br>
       <span class="coords">59.97°N — 30.31°E</span>
@@ -802,26 +1054,34 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
+<div class="marquee" aria-hidden="true" data-nosnippet>
   <div class="marquee-track" id="marqueeTrack"></div>
 </div>
 
 <section id="about">
-  <div class="sec-label reveal">о студии</div>
+  <h2 class="sec-label reveal">о студии</h2>
   <div class="about-grid">
     <p class="about-big reveal">
       <em>Первичный прием</em> состоит из осмотра, функциональной диагностики и тестового занятия.
       Мы составляем <em>индивидуальную программу</em> под ваш запрос. Следим за техникой, дыханием и самочувствием.
     </p>
   </div>
+  <div class="about-seo reveal">
+    <p>
+      <strong>Наша <a href="lfk-v-spb.html" class="about-link">студия ЛФК в СПб</a></strong> находится на Большой Посадской, 16,
+      в Петроградском районе, в 10 минутах пешком от метро «Горьковская». Занятия проходят
+      индивидуально или вдвоём, под контролем кинезиолога — без больших групп и шаблонных программ.
+    </p>
+    <a href="lfk-v-spb.html" class="about-more">Что такое ЛФК &rarr;</a>
+  </div>
   <div class="gallery reveal">
     <a href="individualnye-zanyatiya.html" class="g-item">
-      <img src="images/individual.jpeg" alt="Индивидуальные занятия ЛФК с тренером в СПб" loading="lazy">
-      <span class="g-cap">Индивидуальные занятия под контролем тренера →</span>
+      <img src="images/individual.webp" alt="Индивидуальные занятия ЛФК с тренером в СПб" loading="lazy">
+      <span class="g-cap">Индивидуальные занятия под контролем тренера <i>&rarr;</i></span>
     </a>
     <a href="kabinet-massazha.html" class="g-item">
-      <img src="images/cabinet_massage.jpg" alt="Кабинет массажа на Петроградской в СПб" loading="lazy" style="object-position:center 40%">
-      <span class="g-cap">Кабинет массажа →</span>
+      <img src="images/cabinet_massage.webp" alt="Кабинет массажа на Петроградской в СПб" loading="lazy" style="object-position:center 40%">
+      <span class="g-cap">Кабинет массажа <i>&rarr;</i></span>
     </a>
   </div>
   <div class="stats reveal">
@@ -845,11 +1105,11 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 </section>
 
 <section class="directions" id="directions">
-  <div class="sec-label reveal">с чем работаем</div>
+  <h2 class="sec-label reveal">с чем работаем</h2>
   <div class="dir-list">
     <a href="boli-v-spine-i-shee.html" class="dir-row reveal">
       <div class="dir-num">/01</div>
-      <div class="dir-photo"><img src="images/backpain.jpeg" alt="Спина и шея" loading="lazy"></div>
+      <div class="dir-photo"><img src="images/backpain.webp" alt="Спина и шея" loading="lazy"></div>
       <div class="dir-main">
         <h3>Боли в спине и шее</h3>
         <p>Работаем с межпозвонковой грыжей, укрепляем мышечный корсет и уменьшаем боль в спине.</p>
@@ -858,7 +1118,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
         <a href="reabilitaciya-posle-travm.html" class="dir-row reveal" style="--d:.24s">
       <div class="dir-num">/02</div>
-      <div class="dir-photo"><img src="images/reabilitazia.jpeg" alt="Реабилитация после травм" loading="lazy"></div>
+      <div class="dir-photo"><img src="images/reabilitazia.webp" alt="Реабилитация после травм" loading="lazy"></div>
       <div class="dir-main">
         <h3>Реабилитация после травм</h3>
         <p>Восстановление после операций, переломов, надрывов связок, сухожилий, пластики ПКС и травм стопы.</p>
@@ -867,7 +1127,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
         <a href="kabinet-massazha.html" class="dir-row reveal" style="--d:.08s">
       <div class="dir-num">/03</div>
-      <div class="dir-photo"><img src="images/massage_2.jpg" alt="Массаж" loading="lazy"></div>
+      <div class="dir-photo"><img src="images/massage_2.webp" alt="Массаж" loading="lazy"></div>
       <div class="dir-main">
         <h3>Массаж</h3>
         <p>Кинезиологический, спортивный, расслабляющий массаж.</p>
@@ -876,7 +1136,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
     <a href="rabota-s-detmi.html" class="dir-row reveal" style="--d:.16s">
       <div class="dir-num">/04</div>
-      <div class="dir-photo"><img src="images/deti.JPG" alt="Работа с детьми" loading="lazy" style="object-position:center 90%"></div>
+      <div class="dir-photo"><img src="images/deti.webp" alt="Работа с детьми" loading="lazy" style="object-position:center 90%"></div>
       <div class="dir-main">
         <h3>Работа с детьми</h3>
         <p>Коррекция осанки, сколиоза, кифоза, вальгусных стоп, плоскостопия и общая физическая подготовка ребенка.</p>
@@ -885,7 +1145,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
         <a href="artrit-i-artrozy.html" class="dir-row reveal" style="--d:.08s">
       <div class="dir-num">/05</div>
-      <div class="dir-photo"><img src="images/artroz.jpeg" alt="Артрит и артрозы" loading="lazy" style="object-position:center 70%"></div>
+      <div class="dir-photo"><img src="images/artroz.webp" alt="Артрит и артрозы" loading="lazy" style="object-position:center 70%"></div>
       <div class="dir-main">
         <h3>Артрит и артрозы</h3>
         <p>Работает с гонартрозом, коксартрозом и артрозом плечевого сустава.</p>
@@ -894,7 +1154,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
     <a href="zdorovyj-fitnes.html" class="dir-row reveal" style="--d:.24s">
       <div class="dir-num">/06</div>
-      <div class="dir-photo"><img src="images/fitness.jpeg" alt="Здоровый фитнес" loading="lazy" style="object-position:center 4%"></div>
+      <div class="dir-photo"><img src="images/fitness.webp" alt="Здоровый фитнес" loading="lazy" style="object-position:center 4%"></div>
       <div class="dir-main">
         <h3>Здоровый фитнес</h3>
         <p>Симбиоз бодибилдинга и ЛФК. Набор мышечной массы, жиросжигание, гибкость и тонус и укрепление глубоких мышц-стабилизаторов.</p>
@@ -905,7 +1165,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 </section>
 
 <section id="online">
-  <div class="sec-label reveal">онлайн-программа</div>
+  <h2 class="sec-label reveal">онлайн-программа</h2>
   <h2 class="online-title reveal">Составление индивидуальной видеопрограммы для занятий дома</h2>
   <div class="online-card reveal">
     <div class="online-photo">
@@ -913,6 +1173,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </div>
     <div class="online-info">
       <p class="online-desc">Для онлайн-занятий мы составляем программу в индивидуальном порядке, в видеоформате, где показываем упражнения, объясняем технику, дыхание, ошибки, акценты, количество повторений и т. д. Программа составляется конкретно под ваш запрос. От вас потребуется: информация о травмах, заболеваниях, заключения (если имеются) по снимкам или от врача, в отдельных случаях — фото для полного сбора информации. Работаем с обратной связью.</p>
+      <a href="#contacts" class="online-cta-btn">Для заказа программы обращайтесь в мессенджеры ↓</a>
       <div class="dir-tag">Упражнения с собственным весом<br>Эффективные занятия дома<br>Онлайн-консультация</div>
     </div>
   </div>
@@ -945,31 +1206,33 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 </section>
 
 <section id="docs">
-  <div class="sec-label reveal">специалисты</div>
+  <h2 class="sec-label reveal">специалисты</h2>
   <div class="docs-grid">
-    <div class="doc reveal">
+    <a href="specialist-ivan.html" class="doc reveal">
       <div class="doc-photo">
-        <img src="images/ivan.jpg" alt="Иван">
+        <img src="images/ivan.webp" alt="Иван">
         <span class="doc-idx">тр. /01</span>
       </div>
       <h3 class="doc-name">Иван</h3>
       <div class="doc-role">Кинезиоспециалист · инструктор - методист ЛФК</div>
       <p class="doc-bio">Более 10 лет в физической реабилитации. Специалист с высшим физическим образованием КузГПА и квалификацией профессиональной переподготовки от первого меда по «физической терапии». Опыт работы в центре Бубновского и адаптивном центре физической культуру. Ежегодно проходит программы и курсу повышения квалификации.</p>
-    </div>
-    <div class="doc reveal" style="--d:.15s">
+      <span class="doc-more">сертификаты <i>&rarr;</i></span>
+    </a>
+    <a href="specialist-roman.html" class="doc reveal" style="--d:.15s">
       <div class="doc-photo">
-        <img src="images/roman.jpg" alt="Роман">
+        <img src="images/roman.webp" alt="Роман">
         <span class="doc-idx">тр. /02</span>
       </div>
       <h3 class="doc-name">Роман</h3>
       <div class="doc-role">Инструктор - методист ЛФК · массажист</div>
       <p class="doc-bio">Специалист имеет высшее профильное образование — НГУ им. П. Ф. Лесгафта, направление «Адаптивная физическая культура», профиль «Физическая реабилитация». Среднее медицинское образование — специальность «Сестринское дело». Профессиональная переподготовка — специалист по физической реабилитации (кинезиоспециалист). Дополнительное профессиональное обучение — курсы и программы повышения квалификации в области массажа.</p>
-    </div>
+      <span class="doc-more">сертификаты <i>&rarr;</i></span>
+    </a>
   </div>
 </section>
 
 <section class="reviews" id="reviews">
-  <div class="sec-label reveal">отзывы</div>
+  <h2 class="sec-label reveal">отзывы</h2>
   <div class="reviews-widget reveal">
     <iframe src="https://yandex.ru/maps-reviews-widget/62061529451?comments"
       title="Отзывы о Центре ЛФК и массажа на Яндекс Картах"
@@ -978,7 +1241,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 </section>
 
 <section class="prices" id="prices">
-  <div class="sec-label reveal">цены</div>
+  <h2 class="sec-label reveal">цены</h2>
   <div class="price-list">
     <a href="pervichnaya-konsultaciya.html" class="price-row reveal">
       <div class="price-name">Первичная консультация</div>
@@ -1019,7 +1282,7 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
     </a>
     <a href="videoprogramma-dlya-doma.html" class="price-row reveal" style="--d:.30s">
       <div class="price-name">Индивидуальная видеопрограмма для дома</div>
-      <div class="price-dur">50 мин</div>
+      <div class="price-dur">30 мин</div>
       <div class="price-val">4&nbsp;000 ₽</div>
       <span class="price-arrow">&rarr;</span>
     </a>
@@ -1028,32 +1291,27 @@ footer{overflow:hidden;border-top:1px solid var(--line)}
 </section>
 
 <section id="contacts">
-  <div class="sec-label reveal">контакты</div>
-  <div class="contacts-grid">
-    <div class="reveal">
-      <div class="addr">
-        <span class="a1">Большая</span>
-        <span class="a2">Посадская,</span>
-        <span class="a3">16 <em>— СПб</em></span>
+  <h2 class="sec-label reveal">контакты</h2>
+  <div class="contacts-main reveal">
+    <div class="c-info">
+      <div>
+        <div class="c-addr">СПб, Большая Посадская, 16</div>
+        <div class="c-addr-sub">м. Горьковская / Петроградская</div>
       </div>
-    </div>
-    <div class="reveal" style="--d:.1s">
       <div class="c-hours">
         <b>Пн — Пт</b> · 9:00 — 21:00<br>
         <b>Сб — Вс</b> · 9:00 — 20:00<br>
-        <span style="font-family:var(--serif);font-style:italic;font-size:18px;color:var(--sage);margin-top:12px;display:inline-block">Предварительная запись</span>
+        <span style="font-family:var(--serif);font-style:italic;font-size:16px;color:var(--sage);margin-top:8px;display:inline-block">Предварительная запись</span>
       </div>
-    </div>
-  </div>
-  <div class="contacts-bottom reveal" style="--d:.15s">
-    <div class="cb-links">
-      <div class="c-links">
-        <a class="c-link" href="https://t.me/centr_lfk_massage?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener"><img class="cl-icon" src="telegram.svg?v=2" alt="Telegram"> Telegram <span class="cl-sub">Записаться →</span></a>
-        <a class="c-link" href="https://wa.me/79992120902?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener"><img class="cl-icon" src="whatsapp-icon.svg?v=2" alt="WhatsApp"> WhatsApp <span class="cl-sub">Записаться →</span></a>
-        <a class="c-link" href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener"><img class="cl-icon" src="MAX(1).svg" alt="MAX"> MAX <span class="cl-sub">Записаться →</span></a>
-        <a class="c-link" href="https://mst.link/centr_lfk_i_massazha" target="_blank" rel="noopener"><img class="cl-icon" src="zapis.svg" alt="Онлайн-запись"> Онлайн-запись <span class="cl-sub">Записаться →</span></a>
+      <div>
+        <div class="c-links">
+          <a class="c-link" href="https://t.me/centr_lfk_massage?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener"><img class="cl-icon" src="telegram.svg?v=2" alt="Telegram"> Telegram <span class="cl-sub">→</span></a>
+          <a class="c-link" href="https://wa.me/79992120902?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener"><img class="cl-icon" src="whatsapp-icon.svg?v=2" alt="WhatsApp"> WhatsApp <span class="cl-sub">→</span></a>
+          <a class="c-link" href="https://max.ru/u/f9LHodD0cOK-ViqnbQ7L_XrlPKu3LjOXo0mOGke4SFQ8w277O_IX878OzK4" target="_blank" rel="noopener"><img class="cl-icon" src="max.svg" alt="MAX"> MAX <span class="cl-sub">→</span></a>
+          <a class="c-link" href="https://mst.link/centr_lfk_i_massazha" target="_blank" rel="noopener"><img class="cl-icon" src="zapis.svg" alt="Онлайн-запись"> Онлайн-запись <span class="cl-sub">→</span></a>
+        </div>
+        <p class="c-note">Отвечаем в течение часа</p>
       </div>
-      <p class="c-note">Отвечаем в течение часа</p>
     </div>
     <div class="map-wrap">
       <div class="map-tag">Локация · Большая Посадская, 16</div>
@@ -1097,12 +1355,15 @@ mobMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   document.body.style.overflow = '';
 }));
 
-const dropdownArrow = document.querySelector('.mob-dropdown-arrow');
-const dropdownList = document.querySelector('.mob-dropdown-list');
-dropdownArrow.addEventListener('click', (e) => {
-  e.stopPropagation();
-  dropdownArrow.classList.toggle('open');
-  dropdownList.classList.toggle('open');
+document.querySelectorAll('.mob-dropdown-arrow').forEach(function(arrow){
+  arrow.addEventListener('click',function(e){
+    e.stopPropagation();
+    var list=arrow.closest('.mob-dropdown').querySelector('.mob-dropdown-list');
+    var isOpen=list.classList.contains('open');
+    document.querySelectorAll('.mob-dropdown-list.open').forEach(function(l){l.classList.remove('open')});
+    document.querySelectorAll('.mob-dropdown-arrow.open').forEach(function(a){a.classList.remove('open')});
+    if(!isOpen){list.classList.add('open');arrow.classList.add('open')}
+  });
 });
 
 const header = document.getElementById('header');
@@ -1115,6 +1376,7 @@ window.addEventListener('scroll', () => {
   lastY = y;
 }, {passive:true});
 
+document.querySelectorAll('.nav-toggle').forEach(function(t){t.addEventListener('click',function(e){e.stopPropagation();var d=t.closest('.nav-dropdown');var open=d.classList.contains('open');document.querySelectorAll('.nav-dropdown.open').forEach(function(x){x.classList.remove('open')});if(!open)d.classList.add('open')})});document.addEventListener('click',function(){document.querySelectorAll('.nav-dropdown.open').forEach(function(x){x.classList.remove('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.nav-dropdown.open').forEach(function(x){x.classList.remove('open')})}});
 window.addEventListener('load', () => document.body.classList.add('loaded'));
 setTimeout(() => document.body.classList.add('loaded'), 900);
 
