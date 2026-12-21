@@ -1,0 +1,228 @@
+/* Shared review cards and sources — seo-redesign */
+
+.site-reviews{
+  --reviews-card-bg:#fff;
+  --reviews-card-border:rgba(27,58,82,.22);
+  --reviews-quote-line:rgba(74,144,184,.45);
+}
+
+.review-grid{
+  display:grid;
+  gap:12px;
+  grid-template-columns:minmax(0,1fr);
+}
+
+.review-grid--stack{
+  grid-template-columns:minmax(0,1fr);
+}
+
+@media(min-width:768px){
+  .review-grid--2,
+  .site-reviews .review-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .review-grid--3,
+  .site-reviews .review-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(min-width:1024px){
+  .review-grid--3,
+  .site-reviews .review-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.review-card{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:16px 18px 14px;
+  border:1px solid var(--reviews-card-border, rgba(27,58,82,.22));
+  border-radius:8px;
+  background:var(--reviews-card-bg, #fff);
+}
+
+.review-card__label{
+  margin:0;
+  font-family:var(--mono), 'IBM Plex Mono', monospace;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--dim2, rgba(27,58,82,.55));
+}
+
+.review-card blockquote{
+  margin:0;
+  padding:0 0 0 14px;
+  border-left:2px solid var(--reviews-quote-line, rgba(74,144,184,.45));
+}
+
+.review-card blockquote p{
+  margin:0;
+  max-width:none;
+  font-family:var(--serif), 'Playfair Display', serif;
+  font-size:clamp(16px,1.15vw,18px);
+  line-height:1.5;
+  color:var(--cream, #1B3A52);
+  quotes:"«" "»" "„" "“";
+}
+
+.review-card blockquote p::before{content:open-quote}
+.review-card blockquote p::after{content:close-quote}
+
+.review-card__note{
+  margin:0;
+  max-width:none;
+  font-size:14px;
+  line-height:1.45;
+  color:var(--dim2, rgba(27,58,82,.55));
+}
+
+.review-sources{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 18px;
+  margin-top:14px;
+}
+
+.review-sources a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--cream, #1B3A52);
+  font-weight:650;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+
+.review-sources a:focus-visible{
+  outline:2px solid var(--cream, #1B3A52);
+  outline-offset:3px;
+}
+
+/* ---------- Home reviews: services-aligned shell, 60/40 desktop ---------- */
+.reviews.site-reviews-home{
+  background:var(--bg2, #DDE9F2);
+  padding:0;
+}
+
+.reviews-home__inner{
+  width:min(100%,1440px);
+  margin-inline:auto;
+  padding:clamp(24px,3vw,40px) clamp(16px,2.5vw,36px) clamp(36px,4.4vw,64px);
+}
+
+.site-reviews-home h2{
+  margin:0 0 clamp(16px,2vw,26px);
+  font-family:var(--sans), 'Manrope', sans-serif;
+  font-size:clamp(30px,3.1vw,46px);
+  font-weight:400;
+  line-height:1.13;
+  letter-spacing:-.03em;
+  text-transform:none;
+  color:var(--cream, #1B3A52);
+  display:block;
+}
+
+.site-reviews-home h2::after{content:none;display:none}
+
+/* Links above official Yandex reviews iframe (visible without site JS). */
+.reviews.site-reviews-home .reviews-home__layout{
+  display:grid;
+  gap:12px;
+  align-items:start;
+  justify-items:stretch;
+  grid-template-columns:minmax(0,1fr);
+  max-width:640px;
+}
+
+.site-reviews-home .review-sources--home{
+  margin-top:0;
+  margin-bottom:0;
+}
+
+/* No iframe in markup → collapse widget chrome (no empty box/column). */
+.site-reviews-home .reviews-widget:not(:has(iframe)){
+  display:none;
+  width:0;
+  height:0;
+  margin:0;
+  padding:0;
+  border:0;
+  min-height:0;
+}
+
+.site-reviews-home .reviews-widget:has(iframe){
+  min-width:0;
+  width:100%;
+  max-width:560px;
+}
+
+.site-reviews-home .reviews-widget:has(iframe) .reviews-widget__panel{
+  display:block;
+  width:100%;
+  height:500px;
+  max-height:70vh;
+  border:1px solid var(--line, rgba(27,58,82,.14));
+  border-radius:8px;
+  background:#F7FAFC;
+  overflow:hidden;
+}
+
+/* Stub kept for markup compatibility; no reserved empty space. */
+.site-reviews-home .reviews-widget__stub{
+  display:none;
+}
+
+.site-reviews-home .reviews-widget__iframe{
+  display:block;
+  width:100%;
+  height:100%;
+  border:0;
+  background:#F7FAFC;
+}
+
+@media(min-width:900px){
+  .site-reviews-home .reviews-widget:has(iframe){
+    max-width:640px;
+  }
+
+  .site-reviews-home .reviews-widget:has(iframe) .reviews-widget__panel{
+    height:560px;
+    max-height:none;
+  }
+}
+
+/* Draft landing pages: full-width reviews row inside two-column draft-section */
+.draft-section.draft-reviews{
+  grid-template-columns:1fr;
+}
+
+.draft-section.draft-reviews h2{
+  margin-bottom:14px;
+}
+
+/* Compact pages with serif page h2 */
+.page .site-reviews-block,
+.lfk-section.site-reviews-block,
+.kids-section.site-reviews-block,
+.massage-section.site-reviews-block{
+  margin-top:clamp(28px,4vw,40px);
+}
+
+.site-reviews-compact{
+  margin-top:clamp(20px,3vw,28px);
+  margin-bottom:0;
+  padding:0;
+}
+
+.site-reviews-compact h2{
+  margin:0 0 10px;
+  font-size:clamp(22px,2.2vw,28px);
+  line-height:1.2;
+}
+
+.site-reviews-compact .review-sources{
+  margin-top:0;
+  gap:6px 16px;
+}
+
+.draft-section.site-reviews-compact{
+  margin-top:clamp(16px,2.5vw,24px);
+}
