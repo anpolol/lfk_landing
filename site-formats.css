@@ -1,7 +1,7 @@
 /* Format pages: consultation, pair session, abonement — seo-redesign */
 
 .fmt-page{
-  width:min(100%,900px);
+  width:min(100%,1280px);
   margin-inline:auto;
   padding:60px 44px 0;
   color:var(--cream,#1B3A52);

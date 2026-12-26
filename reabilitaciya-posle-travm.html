@@ -112,6 +112,8 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 @media(max-width:860px){.contacts-main{grid-template-columns:1fr;max-width:540px;margin:0 auto;gap:32px}.c-links{grid-template-columns:1fr}.map-frame{height:200px}}
 </style>
 <link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="site-content.css">
+
 <link rel="stylesheet" href="site-reviews.css">
 <script src="site-header.js" defer></script>
 <script type="application/ld+json">
@@ -322,8 +324,8 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 <div class="lfk-shell">
   <div class="lfk-hero">
     <div>
-      <h1>Восстановление после травм и операций в Санкт-Петербурге</h1>
-      <p>В студии проходят индивидуальные занятия лечебной физкультурой. Инструктор учитывает этап восстановления, рекомендации врача и вашу цель — например, увереннее ходить по лестнице или вернуться к тренировкам.</p>
+      <h1>Восстановление после травм и операций в <span class="h1-city">Санкт-Петербурге</span></h1>
+      <p>В студии проходят индивидуальные занятия ЛФК. Инструктор учитывает этап восстановления, рекомендации врача и вашу цель — например, увереннее ходить по лестнице или вернуться к тренировкам.</p>
       <p class="hero-price">Индивидуальное занятие · <strong>3&nbsp;000 ₽</strong> за 50 минут</p>
       <p class="hero-location">Санкт-Петербург, Большая Посадская, 16 · м. Горьковская</p>
       <div class="hero-links"><a class="text-link" href="#prices">Все цены на этой странице</a></div>
@@ -378,14 +380,14 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
     <h2>Кто проводит занятия</h2>
     <div class="instructors">
       <article class="instructor">
-        <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="" loading="lazy">
+        <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="">
         <div>
           <h3><a class="text-link" href="specialist-ivan.html">Иван Раков</a></h3>
           <p>Специалист по физической реабилитации. Ведёт занятия после переломов, пластики ПКС и эндопротезирования.</p>
         </div>
       </article>
       <article class="instructor">
-        <img src="images/responsive/roman-240.webp" width="240" height="360" alt="" loading="lazy">
+        <img src="images/responsive/roman-240.webp" width="240" height="360" alt="">
         <div>
           <h3><a class="text-link" href="specialist-roman.html">Роман Щербина</a></h3>
           <p>Инструктор-методист ЛФК. Работает с людьми, которые восстанавливаются после травм и операций.</p>
@@ -420,8 +422,11 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
     </dl>
   </section>
 
-  <section class="lfk-section lfk-faq">
-    <h2>Частые вопросы</h2>
+  
+
+  <section class="lfk-section lfk-pair limits-faq">
+    <div class="lfk-faq">
+      <h2>Частые вопросы</h2>
     <details>
       <summary>Когда можно начать ЛФК после операции?</summary>
       <p>Срок определяет лечащий врач. Перед записью уточните у него, какие движения и какая нагрузка сейчас разрешены.</p>
@@ -438,10 +443,9 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
       <a class="btn-solid" href="https://yandex.ru/maps/org/tsentr_lfk_i_massazha/62061529451/?booking%5Bpage%5D=menu&amp;booking%5Bpermalink%5D=62061529451&amp;l=carparks&amp;ll=30.325669%2C59.959697&amp;z=16.5" target="_blank" rel="noopener">Записаться на ЛФК</a>
       <a class="text-link" href="lfk-v-spb.html">Все направления ЛФК</a>
     </div>
-  </section>
-
-  <section class="related">
-    <h2>Смежные направления</h2>
+    </div>
+    <div class="related">
+      <h2>Смежные направления</h2>
     <div class="related-grid related-grid--three">
       <a href="boli-v-spine-i-shee.html" class="related-card">
         <span class="related-card-name">Боли в спине и шее</span>
@@ -458,6 +462,7 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
         <span class="related-card-desc">Тренировки с индивидуальным подбором нагрузки</span>
         <span class="related-card-arrow" aria-hidden="true">&rarr;</span>
       </a>
+    </div>
     </div>
   </section>
 </div>

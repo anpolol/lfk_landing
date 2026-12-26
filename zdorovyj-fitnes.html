@@ -105,6 +105,8 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 
 </style>
 <link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="site-content.css">
+
 <script src="site-header.js" defer></script>
 <script type="application/ld+json">
 {
@@ -256,7 +258,7 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 <div class="lfk-shell">
   <div class="lfk-hero">
     <div>
-      <h1>Здоровый фитнес в Санкт-Петербурге</h1>
+      <h1>Здоровый фитнес в <span class="h1-city">Санкт-Петербурге</span></h1>
       <p>Хотите вернуться к силовым тренировкам после перерыва или впервые попробовать упражнения с отягощением? Инструктор поможет выбрать рабочий вес, покажет технику и подстроит нагрузку под вашу подготовку.</p>
       <p class="hero-price">Индивидуальная тренировка — <strong>3&nbsp;000 ₽</strong> за 50 минут</p>
       <p class="hero-location">Большая Посадская, 16 · м. «Горьковская»</p>
@@ -289,41 +291,42 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
     <p>Во время тренировки инструктор следит за техникой. Если к концу подхода стало сложно сохранять положение тела, он может уменьшить вес или предложить другой вариант упражнения.</p>
   </section>
 
-  <section class="lfk-section" aria-labelledby="who-title">
-    <h2 id="who-title">Кто проводит тренировки</h2>
-    <div class="instructors">
-      <article class="instructor">
-        <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="" loading="lazy">
-        <div>
-          <h3><a class="text-link" href="specialist-ivan.html">Иван Раков</a></h3>
-          <p>Инструктор ЛФК. Ведёт силовые тренировки с индивидуальным подбором нагрузки.</p>
-        </div>
-      </article>
-      <article class="instructor">
-        <img src="images/responsive/roman-240.webp" width="240" height="360" alt="" loading="lazy">
-        <div>
-          <h3><a class="text-link" href="specialist-roman.html">Роман Щербина</a></h3>
-          <p>Инструктор-методист ЛФК. Ведёт здоровый фитнес — силовые упражнения с постепенным изменением нагрузки.</p>
-        </div>
-      </article>
+  <section class="lfk-section lfk-pair">
+    <div>
+      <h2 id="who-title">Кто проводит тренировки</h2>
+      <div class="instructors">
+        <article class="instructor">
+          <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="">
+          <div>
+            <h3><a class="text-link" href="specialist-ivan.html">Иван Раков</a></h3>
+            <p>Инструктор ЛФК. Ведёт силовые тренировки с индивидуальным подбором нагрузки.</p>
+          </div>
+        </article>
+        <article class="instructor">
+          <img src="images/responsive/roman-240.webp" width="240" height="360" alt="">
+          <div>
+            <h3><a class="text-link" href="specialist-roman.html">Роман Щербина</a></h3>
+            <p>Инструктор-методист ЛФК. Ведёт здоровый фитнес — силовые упражнения с постепенным изменением нагрузки.</p>
+          </div>
+        </article>
+      </div>
     </div>
-  </section>
-
-  <section class="lfk-section" id="prices" aria-labelledby="price-title">
-    <h2 id="price-title">Стоимость и запись</h2>
-    <dl class="lfk-rates">
-      <div class="lfk-rate">
-        <dt><a class="text-link" href="individualnye-zanyatiya.html">Индивидуальная тренировка</a></dt>
-        <dd>3&nbsp;000 ₽ · 50 минут</dd>
+    <div id="prices">
+      <h2 id="price-title">Стоимость и запись</h2>
+      <dl class="lfk-rates">
+        <div class="lfk-rate">
+          <dt><a class="text-link" href="individualnye-zanyatiya.html">Индивидуальная тренировка</a></dt>
+          <dd>3&nbsp;000 ₽ · 50 минут</dd>
+        </div>
+        <div class="lfk-rate">
+          <dt><a class="text-link" href="pervichnaya-konsultaciya.html">Первичная консультация</a></dt>
+          <dd>3&nbsp;000 ₽ · 50 минут</dd>
+        </div>
+      </dl>
+      <div class="lfk-actions">
+        <a class="text-link" href="abonement-lfk.html">Условия абонемента</a>
+        <a class="text-link" href="lfk-v-spb.html">Все направления ЛФК</a>
       </div>
-      <div class="lfk-rate">
-        <dt><a class="text-link" href="pervichnaya-konsultaciya.html">Первичная консультация</a></dt>
-        <dd>3&nbsp;000 ₽ · 50 минут</dd>
-      </div>
-    </dl>
-    <div class="lfk-actions">
-      <a class="text-link" href="abonement-lfk.html">Условия абонемента</a>
-      <a class="text-link" href="lfk-v-spb.html">Все направления ЛФК</a>
     </div>
   </section>
 

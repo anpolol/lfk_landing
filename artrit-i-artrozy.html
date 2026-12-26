@@ -112,6 +112,8 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 @media(max-width:860px){.contacts-main{grid-template-columns:1fr;max-width:540px;margin:0 auto;gap:32px}.c-links{grid-template-columns:1fr}.map-frame{height:200px}}
 </style>
 <link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="site-content.css">
+
 <script src="site-header.js" defer></script>
 <script type="application/ld+json">
 {
@@ -321,7 +323,7 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
 <div class="lfk-shell">
   <div class="lfk-hero">
     <div>
-      <h1>ЛФК при артрозе и артрите в Санкт-Петербурге</h1>
+      <h1>ЛФК при артрозе и артрите в <span class="h1-city">Санкт-Петербурге</span></h1>
       <p>Если трудно подняться по лестнице, встать со стула или поднять руку, расскажите об этом на консультации. Инструктор оценит доступный объём движений и подберёт упражнения под ваши повседневные задачи.</p>
       <p class="hero-price">Индивидуальное занятие · <strong>3&nbsp;000 ₽</strong> за 50 минут</p>
       <p class="hero-location">Санкт-Петербург, Большая Посадская, 16 · м. Горьковская</p>
@@ -359,28 +361,28 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
     <p>Перед следующим занятием расскажите, как вы перенесли предыдущую нагрузку. Это поможет инструктору скорректировать программу.</p>
   </section>
 
-  <section class="lfk-section">
-    <h2>Кто проводит занятия</h2>
+  <section class="lfk-section lfk-pair">
+    <div>
+      <h2>Кто проводит занятия</h2>
     <div class="instructors">
       <article class="instructor">
-        <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="" loading="lazy">
+        <img src="images/responsive/ivan-240.webp" width="240" height="360" alt="">
         <div>
           <h3><a class="text-link" href="specialist-ivan.html">Иван Раков</a></h3>
           <p>Специалист по физической реабилитации. Работает с людьми с артрозом и артритом.</p>
         </div>
       </article>
       <article class="instructor">
-        <img src="images/responsive/roman-240.webp" width="240" height="360" alt="" loading="lazy">
+        <img src="images/responsive/roman-240.webp" width="240" height="360" alt="">
         <div>
           <h3><a class="text-link" href="specialist-roman.html">Роман Щербина</a></h3>
           <p>Инструктор-методист ЛФК. Ведёт индивидуальные занятия при заболеваниях суставов, включая артроз и артрит.</p>
         </div>
       </article>
     </div>
-  </section>
-
-  <section class="lfk-section">
-    <h2 id="prices" tabindex="-1">Стоимость занятий</h2>
+    </div>
+    <div>
+      <h2 id="prices" tabindex="-1">Стоимость занятий</h2>
     <dl class="lfk-rates">
       <div class="lfk-rate">
         <dt><a class="text-link" href="pervichnaya-konsultaciya.html">Первичная консультация</a></dt>
@@ -395,10 +397,13 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
         <dd>Посмотреть условия</dd>
       </div>
     </dl>
+    </div>
   </section>
 
-  <section class="lfk-section lfk-faq">
-    <h2>Частые вопросы</h2>
+
+  <section class="lfk-section lfk-pair limits-faq">
+    <div class="lfk-faq">
+      <h2>Частые вопросы</h2>
     <details>
       <summary>Будет ли программа одинаковой у двух людей с одним диагнозом?</summary>
       <p>Упражнения подбирают индивидуально. Даже при одной стадии артроза у людей могут отличаться подвижность сустава, переносимость нагрузки и цели занятий.</p>
@@ -411,10 +416,9 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
       <a class="btn-solid" href="https://mst.link/centr_lfk_i_massazha" target="_blank" rel="noopener">Записаться на ЛФК</a>
       <a class="text-link" href="lfk-v-spb.html">Все направления ЛФК</a>
     </div>
-  </section>
-
-  <section class="related">
-    <h2>Смежные направления</h2>
+    </div>
+    <div class="related">
+      <h2>Смежные направления</h2>
     <div class="related-grid">
       <a href="boli-v-spine-i-shee.html" class="related-card">
         <span class="related-card-name">Боли в спине и шее</span>
@@ -426,6 +430,7 @@ footer{background:var(--cream);border-top:1px solid rgba(234,242,248,.14)}
         <span class="related-card-desc">Общий и зональный оздоровительный массаж</span>
         <span class="related-card-arrow" aria-hidden="true">&rarr;</span>
       </a>
+    </div>
     </div>
   </section>
 </div>

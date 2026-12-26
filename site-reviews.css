@@ -96,16 +96,17 @@
   outline-offset:3px;
 }
 
-/* ---------- Home reviews: services-aligned shell, 60/40 desktop ---------- */
+/* ---------- Home reviews: 1280 shell, sources + widget on desktop ---------- */
 .reviews.site-reviews-home{
   background:var(--bg2, #DDE9F2);
-  padding:0;
+  padding-block:0;
+  padding-inline:clamp(16px,3vw,40px);
 }
 
 .reviews-home__inner{
-  width:min(100%,1440px);
+  width:100%;
   margin-inline:auto;
-  padding:clamp(24px,3vw,40px) clamp(16px,2.5vw,36px) clamp(36px,4.4vw,64px);
+  padding:clamp(20px,2.6vw,36px) 0 clamp(28px,3.6vw,48px);
 }
 
 .site-reviews-home h2{
@@ -120,16 +121,20 @@
   display:block;
 }
 
+.reviews-home__aside{
+  min-width:0;
+}
+
 .site-reviews-home h2::after{content:none;display:none}
 
 /* Links above official Yandex reviews iframe (visible without site JS). */
 .reviews.site-reviews-home .reviews-home__layout{
   display:grid;
-  gap:12px;
-  align-items:start;
+  gap:16px;
+  align-items:stretch;
   justify-items:stretch;
   grid-template-columns:minmax(0,1fr);
-  max-width:640px;
+  max-width:none;
 }
 
 .site-reviews-home .review-sources--home{
@@ -137,8 +142,13 @@
   margin-bottom:0;
 }
 
+.site-reviews-home .review-sources--home a{
+  text-decoration:underline;
+}
+
 /* No iframe in markup → collapse widget chrome (no empty box/column). */
-.site-reviews-home .reviews-widget:not(:has(iframe)){
+.site-reviews-home .reviews-widget:not(:has(iframe)),
+.site-reviews-home .reviews-home__layout.is-fallback .reviews-widget{
   display:none;
   width:0;
   height:0;
@@ -151,18 +161,36 @@
 .site-reviews-home .reviews-widget:has(iframe){
   min-width:0;
   width:100%;
-  max-width:560px;
+  max-width:none;
 }
 
 .site-reviews-home .reviews-widget:has(iframe) .reviews-widget__panel{
   display:block;
   width:100%;
-  height:500px;
-  max-height:70vh;
+  height:min(520px, 70vh);
   border:1px solid var(--line, rgba(27,58,82,.14));
-  border-radius:8px;
+  border-radius:10px;
   background:#F7FAFC;
   overflow:hidden;
+}
+
+.site-reviews-home .reviews-home__layout.is-fallback .review-sources--home,
+.site-reviews-home .reviews-home__layout:not(:has(iframe)) .review-sources--home{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 16px;
+}
+
+.site-reviews-home .reviews-home__layout.is-fallback .review-sources--home a,
+.site-reviews-home .reviews-home__layout:not(:has(iframe)) .review-sources--home a{
+  display:flex;
+  width:100%;
+  min-height:72px;
+  padding:16px 18px;
+  border:1px solid var(--line, rgba(27,58,82,.14));
+  border-radius:10px;
+  background:#F7FAFC;
+  text-decoration:underline;
 }
 
 /* Stub kept for markup compatibility; no reserved empty space. */
@@ -179,13 +207,70 @@
 }
 
 @media(min-width:900px){
+  .reviews.site-reviews-home .reviews-home__layout:has(iframe):not(.is-fallback){
+    display:grid;
+    grid-template-columns:minmax(280px,0.78fr) minmax(0,1.22fr);
+    column-gap:28px;
+    align-items:stretch;
+  }
+
+  .site-reviews-home .reviews-home__layout:has(iframe):not(.is-fallback) .reviews-home__aside{
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    min-height:560px;
+  }
+
+  .site-reviews-home .reviews-home__layout:has(iframe):not(.is-fallback) .reviews-home__aside h2{
+    margin-bottom:18px;
+  }
+
+  .site-reviews-home .reviews-home__layout.is-fallback,
+  .site-reviews-home .reviews-home__layout:not(:has(iframe)){
+    display:block;
+  }
+
+  .site-reviews-home .reviews-home__layout:has(iframe):not(.is-fallback) .review-sources--home{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:auto;
+  }
+
+  .site-reviews-home .reviews-home__layout.is-fallback .review-sources--home,
+  .site-reviews-home .reviews-home__layout:not(:has(iframe)) .review-sources--home{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px 16px;
+  }
+
+  .site-reviews-home .reviews-home__layout:has(iframe):not(.is-fallback) .review-sources--home a,
+  .site-reviews-home .reviews-home__layout.is-fallback .review-sources--home a,
+  .site-reviews-home .reviews-home__layout:not(:has(iframe)) .review-sources--home a{
+    display:flex;
+    width:100%;
+    min-height:88px;
+    padding:18px 20px;
+    border:1px solid var(--line, rgba(27,58,82,.14));
+    border-radius:10px;
+    background:#F7FAFC;
+    align-items:center;
+  }
+
   .site-reviews-home .reviews-widget:has(iframe){
-    max-width:640px;
+    max-width:none;
   }
 
   .site-reviews-home .reviews-widget:has(iframe) .reviews-widget__panel{
     height:560px;
     max-height:none;
+  }
+}
+
+@media(max-width:899px){
+  .site-reviews-home .reviews-home__layout.is-fallback .review-sources--home,
+  .site-reviews-home .reviews-home__layout:not(:has(iframe)) .review-sources--home{
+    grid-template-columns:1fr;
   }
 }
 
