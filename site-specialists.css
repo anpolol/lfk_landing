@@ -14,7 +14,7 @@
 }
 
 .spec-page{
-  width:min(100%,1440px);
+  width:min(100%,1280px);
   margin-inline:auto;
   padding:clamp(24px,3vw,40px) clamp(16px,2.5vw,36px) clamp(40px,5vw,72px);
   color:var(--spec-ink);
@@ -62,7 +62,7 @@
 
 .spec-lead{
   margin:0 0 22px;
-  max-width:48ch;
+  max-width:none;
   font-size:clamp(16px,1.2vw,18px);
   font-weight:300;
   line-height:1.65;
@@ -125,6 +125,7 @@
   display:block;
   width:100%;
   max-width:520px;
+  max-height:620px;
   margin-inline:auto;
   height:auto;
   aspect-ratio:2/3;
@@ -227,6 +228,9 @@
   display:block;
   width:100%;
   height:auto;
+  max-height:420px;
+  object-fit:contain;
+  background:#fff;
 }
 
 .spec-doc__zoom{
@@ -356,7 +360,7 @@
   grid-template-columns:1fr 1.4fr;
   gap:48px;
   align-items:stretch;
-  width:min(100%,1440px);
+  width:min(100%,1280px);
   margin-inline:auto;
 }
 
@@ -480,7 +484,7 @@ footer.spec-footer{
 }
 .spec-footer__meta{
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  width:min(100%,1440px);margin-inline:auto;
+  width:min(100%,1280px);margin-inline:auto;
   padding:22px clamp(16px,2.5vw,36px);
   font-family:var(--spec-mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;
   color:rgba(234,242,248,.45);
@@ -496,8 +500,10 @@ footer.spec-footer{
     gap:16px;
   }
   .spec-portrait{
-    max-width:280px;
-    margin-inline:0;
+    width:min(100%,520px);
+    max-width:min(100%,520px);
+    max-height:560px;
+    margin-inline:auto;
   }
   .spec-docs{grid-template-columns:1fr}
   .spec-contacts-main{grid-template-columns:1fr;gap:28px}
@@ -507,7 +513,11 @@ footer.spec-footer{
 
 @media(max-width:560px){
   .spec-price{grid-template-columns:1fr;gap:4px}
-  .spec-portrait{max-width:220px}
+  .spec-portrait{
+    width:min(100%,280px);
+    max-width:min(100%,280px);
+    max-height:420px;
+  }
 }
 
 @media(prefers-reduced-motion:reduce){

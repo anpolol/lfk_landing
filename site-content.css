@@ -1,0 +1,782 @@
+/* Shared V3 content layout: 1280px shell, grids, cards, FAQ, contacts. */
+
+.gridlines{display:none !important}
+
+.h1-city{white-space:nowrap}
+
+.massage-shell,
+.lfk-shell,
+.draft-shell{
+  width:min(100%,1280px) !important;
+  margin-inline:auto;
+  padding-inline:clamp(16px,3vw,40px) !important;
+}
+
+.fmt-page,
+main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)){
+  width:min(100%,1280px) !important;
+  max-width:1280px !important;
+  margin-inline:auto;
+  padding-inline:clamp(16px,3vw,40px) !important;
+}
+
+.spec-page{
+  width:min(100%,1280px) !important;
+  padding-inline:clamp(16px,3vw,40px) !important;
+}
+
+.hero,
+.services,
+.studio,
+.directions,
+#docs,
+#prices,
+#online,
+#reviews,
+#visit,
+.visit{
+  width:min(100%,1280px);
+  margin-inline:auto;
+}
+
+/* Homepage: keep identity, reduce unused vertical space. */
+body:has(.hero) section{
+  padding-block:clamp(40px,5vw,80px);
+  padding-inline:clamp(16px,3vw,40px);
+}
+
+body:has(.hero) .sec-label{margin-bottom:clamp(16px,2.4vw,28px)}
+
+.massage-hero,
+.split-2,
+.specialist-price,
+.limits-faq,
+.cta-band,
+.lfk-pair,
+.fmt-pair,
+.massage-rates-profile,
+.kids-hero,
+.lfk-hero,
+.draft-hero,
+.session-intro,
+.fmt-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(24px,4vw,48px);
+  align-items:start;
+}
+
+.massage-hero,
+.cta-band,
+.kids-hero,
+.lfk-hero,
+.draft-hero,
+.session-intro,
+.fmt-hero{align-items:center}
+
+.massage-hero{max-width:none !important}
+
+.massage-hero:not(:has(img)),
+.lfk-hero:not(:has(img)),
+.draft-hero:not(:has(img)),
+.kids-hero:not(:has(img)),
+.session-intro:not(:has(img)){
+  grid-template-columns:minmax(0,1fr);
+}
+
+.massage-hero:not(:has(img)) h1{
+  max-width:min(100%,18em);
+}
+
+@media(min-width:901px){
+  .massage-hero:not(:has(img)){
+    grid-template-columns:minmax(0,0.92fr) minmax(0,1.08fr);
+    gap:12px clamp(24px,4vw,48px);
+    align-items:start;
+  }
+  .massage-hero:not(:has(img)) > div{
+    display:contents;
+  }
+  .massage-hero:not(:has(img)) h1{
+    grid-column:1;
+    grid-row:1 / span 8;
+    max-width:none;
+  }
+  .massage-hero:not(:has(img)) p,
+  .massage-hero:not(:has(img)) a{
+    grid-column:2;
+    max-width:none;
+  }
+
+  .fmt-hero--solo .fmt-hero__copy,
+  .vid-hero{
+    display:grid;
+    grid-template-columns:minmax(0,0.92fr) minmax(0,1.08fr);
+    gap:12px clamp(24px,4vw,48px);
+    align-items:start;
+    max-width:none !important;
+  }
+  .fmt-hero--solo h1,
+  .vid-hero h1{
+    grid-column:1;
+    grid-row:1;
+  }
+  .fmt-hero--solo .fmt-hero__copy > :not(h1),
+  .vid-hero > :not(h1){
+    grid-column:2;
+  }
+  .fmt-hero--solo .fmt-lead,
+  .vid-hero .vid-lead{
+    max-width:none;
+  }
+}
+
+.massage-section,
+.lfk-section,
+.fmt-section,
+.spec-section,
+.kids-section,
+.draft-section,
+.vid-section{
+  padding-block:clamp(24px,3.6vw,48px);
+}
+
+.massage-section{border-top:0}
+.massage-copy,
+.section-copy,
+.vid-hero{
+  max-width:none !important;
+  margin-inline:0 !important;
+}
+
+.vid-hero .vid-lead,
+.fmt-hero--solo .fmt-lead{
+  max-width:72ch;
+}
+
+.massage-shell p,
+.lfk-shell p,
+.draft-shell p,
+.fmt-page p,
+main.page > p,
+main.page .page p{
+  max-width:68ch;
+}
+
+.massage-section > p,
+.lfk-section > p,
+.fmt-section > p,
+.vid-section > p,
+.kids-section > p,
+.draft-section > p{
+  max-width:none;
+}
+
+.lfk-rates,
+.lfk-faq,
+.kids-rates,
+.kids-topics,
+.draft-rates,
+.page-rates,
+.fmt-table-wrap{
+  max-width:none !important;
+}
+
+.article-cover,
+.article-cover img,
+.gallery-2 .article-img,
+.gallery-2 .article-img img,
+.photo-row img,
+.gallery-3 .article-img img{
+  max-height:420px;
+  object-fit:cover;
+}
+
+.article-cover{
+  overflow:hidden;
+  border-radius:10px;
+  margin-bottom:clamp(24px,3vw,40px) !important;
+}
+
+.article-cover img{
+  width:100%;
+  height:100%;
+  display:block;
+}
+
+.gallery-2 .article-img{
+  aspect-ratio:4/3 !important;
+  overflow:hidden;
+  border-radius:10px;
+}
+
+.gallery-2 .article-img img{
+  width:100%;
+  height:100%;
+}
+
+.photo-row img{
+  aspect-ratio:4/3 !important;
+  height:auto;
+  width:100%;
+}
+
+#docs .doc-photo{
+  max-height:520px;
+}
+
+.massage-photo,
+.page-photo,
+.process-photo,
+.fmt-hero__media img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:460px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.massage-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 20px;
+}
+
+.zone-grid,
+.massage-grid:has(> :nth-child(6)){
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px 20px;
+}
+
+.massage-grid > *,
+.zone-card,
+.note-card{
+  min-width:0;
+}
+
+.zone-card,
+.note-card,
+.rates,
+.massage-faq details,
+.lfk-faq details,
+.lfk-rates,
+.related-card,
+.instructor,
+.format-link,
+.kids-rates,
+.draft-rates,
+.page-rates,
+.fmt-pair-block{
+  background:#F7FAFC;
+  border:1px solid var(--line,rgba(27,58,82,.14));
+  border-radius:10px;
+}
+
+.massage-profile{
+  display:grid !important;
+  grid-template-columns:168px minmax(0,1fr) !important;
+  gap:18px;
+  align-items:center;
+  max-width:none !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+}
+
+.massage-profile img{
+  display:block !important;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:10px;
+}
+
+.instructor{
+  display:grid;
+  grid-template-columns:120px minmax(0,1fr);
+  gap:14px;
+  align-items:center;
+  padding:14px;
+  min-width:0;
+}
+
+.instructor > *,
+.massage-profile > *{
+  min-width:0;
+}
+
+.instructor p,
+.massage-profile p{
+  overflow-wrap:break-word;
+}
+
+.instructor img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:10px;
+}
+
+.rates{overflow:hidden;max-width:none !important}
+.rates-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:8px 12px;
+  align-items:center;
+  padding:14px 16px;
+  min-height:52px;
+}
+
+.lfk-topics,
+.kids-topics,
+.related-grid,
+.instructors,
+.people,
+.photo-row,
+.gallery-2{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 20px;
+}
+
+.lfk-pair .instructors,
+.specialist-price .people,
+.specialist-price .instructors{
+  grid-template-columns:1fr;
+}
+
+.related-grid--three,
+.gallery-3{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px 20px;
+}
+
+.cta-band{
+  background:var(--bg2,#DDE9F2);
+  border-radius:12px;
+  padding:clamp(24px,3vw,36px);
+}
+
+.cta-band .btn-solid,
+.cta-band .fmt-btn{
+  margin-top:0;
+  justify-self:end;
+}
+
+.fmt-hero{
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr) !important;
+  gap:clamp(32px,4vw,48px) !important;
+}
+
+.fmt-hero--solo{
+  grid-template-columns:minmax(0,1fr) !important;
+  max-width:none !important;
+}
+
+.fmt-steps{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 24px;
+}
+
+.vid-steps{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px 24px;
+}
+
+.fmt-steps li,
+.vid-steps li{border-top:0;padding:0}
+
+#contacts .massage-shell{/* keep inner 1280 */}
+
+#contacts .contacts-main,
+.contacts-main{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);
+  gap:40px;
+  align-items:stretch;
+}
+
+.map-wrap{
+  position:relative;
+  overflow:hidden;
+  min-height:380px;
+  border-radius:10px;
+}
+
+.map-frame{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:380px;
+  border:0;
+}
+
+.f-meta{
+  max-width:1280px !important;
+  margin-inline:auto;
+  padding-inline:clamp(16px,3vw,40px) !important;
+}
+
+/* Leftover old-header offsets after the shared sticky header. */
+.lfk-shell,
+.draft-shell,
+.massage-shell{
+  padding-top:0 !important;
+}
+
+.fmt-page,
+main.page,
+.spec-page{
+  padding-top:clamp(20px,3vw,36px) !important;
+}
+
+.site-header + .page,
+.site-header + main.page,
+.site-header + .fmt-page,
+.site-header + .spec-page{
+  padding-block-start:clamp(20px,3vw,36px) !important;
+}
+
+@media(min-width:901px){
+  .massage-section:not(.site-reviews-compact) .massage-copy:has(> h2){
+    display:grid;
+    grid-template-columns:minmax(200px,0.38fr) minmax(0,1fr);
+    column-gap:clamp(24px,4vw,48px);
+    row-gap:10px;
+    align-items:start;
+  }
+  .massage-section:not(.site-reviews-compact) .massage-copy:has(> h2) > h2{
+    grid-column:1;
+    grid-row:1;
+    margin-bottom:0;
+  }
+  .massage-section:not(.site-reviews-compact) .massage-copy:has(> h2) > :not(h2){
+    grid-column:2;
+  }
+  .massage-section:not(.site-reviews-compact) .massage-copy:has(> h2) p,
+  .massage-section:not(.site-reviews-compact) .massage-copy:has(> h2) li{
+    max-width:none;
+  }
+
+  .massage-section:has(> h2 + .massage-copy),
+  .massage-section:has(> h2 + p):not(.site-reviews-compact){
+    display:grid;
+    grid-template-columns:minmax(200px,0.38fr) minmax(0,1fr);
+    column-gap:clamp(24px,4vw,48px);
+    row-gap:14px;
+    align-items:start;
+  }
+  .massage-section:has(> h2 + .massage-copy) > h2,
+  .massage-section:has(> h2 + p):not(.site-reviews-compact) > h2{
+    grid-column:1;
+    margin-bottom:0;
+  }
+  .massage-section:has(> h2 + .massage-copy) > .massage-copy,
+  .massage-section:has(> h2 + p):not(.site-reviews-compact) > p{
+    grid-column:2;
+  }
+  .massage-section:has(> h2 + .massage-copy) > :not(h2):not(.massage-copy),
+  .massage-section:has(> h2 + p):not(.site-reviews-compact) > :not(h2):not(p){
+    grid-column:1 / -1;
+  }
+  .massage-section:has(> h2 + .massage-copy) p,
+  .massage-section:has(> h2 + p):not(.site-reviews-compact) p{
+    max-width:none;
+  }
+
+  .lfk-section:has(> h2):has(> p):not(.lfk-pair):not(.site-reviews-compact),
+  .kids-section:has(> h2):not(.lfk-pair):not(.site-reviews-compact),
+  .fmt-section:has(> h2):has(> p):not(.fmt-pair),
+  .vid-section:has(> h2):has(> p):not(.fmt-pair),
+  .spec-section:has(> h2):has(> p):not(:has(.spec-docs)){
+    display:grid;
+    grid-template-columns:minmax(200px,0.38fr) minmax(0,1fr);
+    column-gap:clamp(24px,4vw,48px);
+    row-gap:10px;
+    align-items:start;
+  }
+  .lfk-section:has(> h2):has(> p):not(.lfk-pair):not(.site-reviews-compact) > h2,
+  .kids-section:has(> h2):not(.lfk-pair):not(.site-reviews-compact) > h2,
+  .fmt-section:has(> h2):has(> p):not(.fmt-pair) > h2,
+  .vid-section:has(> h2):has(> p):not(.fmt-pair) > h2,
+  .spec-section:has(> h2):has(> p):not(:has(.spec-docs)) > h2{
+    grid-column:1;
+    grid-row:1;
+    margin-bottom:0;
+  }
+  .lfk-section:has(> h2):has(> p):not(.lfk-pair):not(.site-reviews-compact) > :not(h2),
+  .kids-section:has(> h2):not(.lfk-pair):not(.site-reviews-compact) > :not(h2),
+  .fmt-section:has(> h2):has(> p):not(.fmt-pair) > :not(h2),
+  .vid-section:has(> h2):has(> p):not(.fmt-pair) > :not(h2),
+  .spec-section:has(> h2):has(> p):not(:has(.spec-docs)) > :not(h2){
+    grid-column:2;
+  }
+  .lfk-section:has(> h2):has(> p) > p,
+  .kids-section:has(> h2):has(> p) > p,
+  .fmt-section:has(> h2):has(> p):not(.fmt-pair) > p,
+  .spec-section:has(> h2):has(> p) > p{
+    max-width:none;
+  }
+
+  .spec-section:has(> .spec-list),
+  .spec-section:has(> .spec-prices){
+    display:grid;
+    grid-template-columns:minmax(200px,0.38fr) minmax(0,1fr);
+    column-gap:clamp(24px,4vw,48px);
+    align-items:start;
+  }
+  .spec-section:has(> .spec-list) > h2,
+  .spec-section:has(> .spec-prices) > h2{
+    grid-column:1;
+  }
+  .spec-section:has(> .spec-list) > .spec-list,
+  .spec-section:has(> .spec-prices) > .spec-prices{
+    grid-column:2;
+  }
+  .spec-list{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px 16px;
+  }
+
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)){
+    display:grid;
+    grid-template-columns:minmax(200px,0.34fr) minmax(0,1fr);
+    column-gap:clamp(24px,4vw,48px);
+    align-items:start;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h1,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h1 + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .format-guide,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .session-intro,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .format-comparison,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > figure,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-2,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-3,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .site-reviews,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .btn-solid,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > #contacts{
+    grid-column:1 / -1;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .page-rates,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .page-rates + p{
+    grid-column:2;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2{
+    grid-column:1;
+    margin-top:clamp(28px,3.4vw,44px);
+    margin-bottom:12px;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2 + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2 + ul{
+    margin-top:clamp(28px,3.4vw,44px);
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > ul{
+    grid-column:2;
+    max-width:none;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h1 + p{
+    max-width:none;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > ul:not(.format-list){
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px 28px;
+  }
+
+  /* After full-width media, keep following copy on the full shell instead of an empty left column. */
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2:has(+ .gallery-2),
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2:has(+ .gallery-3),
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > h2:has(+ figure){
+    grid-column:1 / -1;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-2 + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-2 + p + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-3 + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .gallery-3 + ul,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > figure + p,
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > figure + ul{
+    grid-column:1 / -1;
+    max-width:none;
+  }
+  main.page:not(:has(.massage-shell)):not(:has(.lfk-shell)):not(:has(.draft-shell)):not(:has(.kids-hero)) > .format-comparison p{
+    max-width:none;
+  }
+  main.page:has(> .session-intro) > p + p{
+    grid-column:1 / -1;
+    max-width:none;
+  }
+
+  .format-guide:has(> .format-note){
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    column-gap:20px;
+    row-gap:10px;
+  }
+  .format-guide:has(> .format-note) > h2,
+  .format-guide:has(> .format-note) > .format-list{
+    grid-column:1 / -1;
+  }
+  .format-guide .format-note{
+    margin-top:8px;
+    max-width:none;
+  }
+
+  .fit-tasks{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px 20px;
+  }
+  .fit-tasks li{
+    padding:16px 18px;
+    border:1px solid var(--line,rgba(27,58,82,.14));
+    border-radius:10px;
+    background:#F7FAFC;
+  }
+  .fit-tasks li:last-child{
+    border-bottom:1px solid var(--line,rgba(27,58,82,.14));
+  }
+}
+
+.services > p{
+  max-width:none !important;
+}
+
+#online .vcourses-title + .online-desc{
+  max-width:none;
+}
+
+#online .vcourses-title{
+  margin-top:clamp(36px,4.5vw,64px);
+}
+
+.visit-payment p{
+  max-width:none;
+}
+
+@media(min-width:768px){
+  .site-reviews-compact .review-sources{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px 16px;
+  }
+  .site-reviews-compact .review-sources a{
+    display:flex;
+    width:100%;
+    min-height:56px;
+    padding:14px 16px;
+    border:1px solid var(--line,rgba(27,58,82,.14));
+    border-radius:10px;
+    background:#F7FAFC;
+    text-decoration:underline;
+    text-underline-offset:.2em;
+  }
+}
+
+/* Orphan last card in a 3-col grid: stretch it so the right side is not empty. */
+@media(min-width:1024px){
+  .massage-grid:has(> :nth-child(6)) > :last-child:nth-child(3n+1),
+  .zone-grid > :last-child:nth-child(3n+1){
+    grid-column:1 / -1;
+  }
+}
+
+@media(min-width:901px){
+  .lfk-topics > :last-child:nth-child(odd),
+  .kids-topics > :last-child:nth-child(odd){
+    grid-column:1 / -1;
+  }
+}
+
+@media(max-width:1023px){
+  .massage-grid,
+  .massage-grid:has(> :nth-child(6)),
+  .zone-grid,
+  .related-grid--three{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .massage-grid > :last-child:nth-child(odd),
+  .zone-grid > :last-child:nth-child(odd){
+    grid-column:1 / -1;
+  }
+}
+
+@media(max-width:900px){
+  .spec-list{grid-template-columns:1fr}
+  .massage-hero,
+  .split-2,
+  .specialist-price,
+  .limits-faq,
+  .cta-band,
+  .lfk-pair,
+  .fmt-pair,
+  .fmt-hero,
+  .lfk-hero,
+  .kids-hero,
+  .draft-hero,
+  .session-intro,
+  .massage-rates-profile,
+  .photo-row,
+  .gallery-2{
+    grid-template-columns:1fr !important;
+    gap:20px;
+  }
+  .cta-band .btn-solid,
+  .cta-band .fmt-btn{
+    width:100%;
+    justify-self:stretch;
+  }
+  .massage-profile{grid-template-columns:112px minmax(0,1fr) !important}
+  .fmt-steps,
+  .vid-steps,
+  .lfk-topics,
+  .kids-topics,
+  .related-grid,
+  .instructors,
+  .people{
+    grid-template-columns:1fr;
+  }
+  .map-wrap,
+  .map-frame{min-height:240px}
+  #contacts .contacts-main,
+  .contacts-main{
+    grid-template-columns:1fr;
+    max-width:none;
+    gap:24px;
+  }
+}
+
+@media(max-width:760px){
+  body:has(.hero) section{
+    padding-block:clamp(32px,8vw,48px);
+    padding-inline:16px;
+  }
+}
+
+@media(max-width:680px){
+  .massage-grid,
+  .massage-grid:has(> :nth-child(6)),
+  .zone-grid,
+  .related-grid--three,
+  .gallery-3{
+    grid-template-columns:1fr;
+  }
+  .massage-profile{grid-template-columns:96px minmax(0,1fr) !important;gap:14px}
+  .massage-shell h1,
+  .lfk-shell h1,
+  main.page h1,
+  .fmt-page h1{
+    font-size:clamp(28px,8vw,36px);
+    max-width:none;
+  }
+}
+
